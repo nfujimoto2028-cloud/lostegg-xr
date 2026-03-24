@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/LostEggXr/Scenes/Title.unity
+    guid: 94ed24ee988c1a94c906f4c5812a36c8
+  - enabled: 1
+    path: Assets/LostEggXr/Scenes/LostEggStage.unity
+    guid: bd550b342ccc8a24aaaed12d2d8f7fdc
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 33c9ca915da33124192e5618353ec277, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a59cade8f320c47488b3fe7d572ad699, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 34d27e1421627f44fbbd51f6c6ce6b8b, type: 2}
